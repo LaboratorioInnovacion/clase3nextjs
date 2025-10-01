@@ -1,0 +1,23 @@
+# DELETE /api/users/1
+### Obtener todos los usuarios
+@baseUrl = http://localhost:3000
+{{baseUrl}}/api/users/1
+### Eliminar usuario por id
+DELETE {{baseUrl}}/api/users/9a949e40-b3a6-4617-b002-31bb6557dbf5
+### Actualizar usuario por id
+PUT {{baseUrl}}/api/users/9d3ef89e-3b90-492f-969d-79101eb1f292
+Content-Type: application/json
+
+{
+  "name": "Nuevo Nombre",
+  "email": "nuevo@email.com"
+}
+
+### Actualizar usuario por id
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "name": "asd asd",
+  "email": "asd@asd.com"
+}
